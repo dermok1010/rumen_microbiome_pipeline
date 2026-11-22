@@ -44,8 +44,11 @@ diverge until the user deliberately re-deploys the rebuilt version there.
   <entry>`). These are inherently HPC-specific (module loads, Slurm
   directives) -- that's correct, don't try to make them VM-portable.
   `run/nz_comparison/` is a separate, stand-alone job package for BSI's
-  NZ_comparison 16S run (16S-vs-RE-RRS samples, probably V3-V4 341F/805R);
-  prepared 2026-10-20, not yet submitted -- see its README.
+  NZ_comparison 16S run (16S-vs-RE-RRS samples, V3-V4 341F/805R);
+  prepared 2026-10-20, not yet submitted -- see its README. The V3-V4 table
+  already in use downstream was itself produced with this pipeline (only the
+  region-specific trim/trunc parameters changed); Dermot confirmed 22 Nov 2026
+  that BSI have no QIIME2 setup of their own, so don't describe it as "BSI's run".
 - `legacy_manual_pipeline/` -- pre-Nextflow standalone scripts. Already
   archived by the pipeline's original author (commit message: "Refactor
   repo: promote Nextflow pipeline and archive legacy manual workflow");
